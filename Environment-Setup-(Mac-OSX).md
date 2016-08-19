@@ -40,7 +40,7 @@ Run the command `gem install rails -v 4.2.5`.
 6. Install Bundler  
 [Bundler](http://bundler.io/) is a ruby dependency manager.  
 Type `ruby --version` and confirm you are using Ruby 2.3.0.  
-Run the command `gem install bundler`.  
+Run the command `gem install bundler`.  After, run `bundle install`.
 
 7. Install PostgreSQL  
 [PostgreSQL](http://www.postgresql.org/) is a database.  
