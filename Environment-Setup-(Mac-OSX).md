@@ -54,3 +54,8 @@ _If you get an error about homebrew not being able to link node, try the solutio
 9. Install Bower using NodeJS  
 [Bower](https://bower.io/) is a front-end package manager.  
 Run the command `npm install -g bower`.  
+
+10. cd into `frontend/` and run `npm install` and `bower install`.  
+11. Run `brunch watch --server` to run the frontend. It is available on `localhost:3333`
+12. cd into the root folder and use `foreman start -f Procfile-dev` to run the backend.
+  * If you don't have foreman installed, install it (alternatively run `bundle exec rails s -p 5000`).
