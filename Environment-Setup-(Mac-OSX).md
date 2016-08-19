@@ -59,3 +59,9 @@ Run the command `npm install -g bower`.
 11. Run `brunch watch --server` to run the frontend. It is available on `localhost:3333`
 12. cd into the root folder and use `foreman start -f Procfile-dev` to run the backend.
   * If you don't have foreman installed, install it (alternatively run `bundle exec rails s -p 5000`).
+
+# Getting development environment running
+1. Run the database postgres `postgres -D /usr/local/var/postgres`
+2. Run the rails server via Foreman `foreman start -f Procfile-dev`
+3. `cd` into the `frontend/`, run `brunch watch --server`.
+4. Go to `localhost:3333`.
