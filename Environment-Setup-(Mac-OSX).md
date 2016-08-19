@@ -55,13 +55,13 @@ _If you get an error about homebrew not being able to link node, try the solutio
 [Bower](https://bower.io/) is a front-end package manager.  
 Run the command `npm install -g bower`.  
 
-10. cd into `frontend/` and run `npm install` and `bower install`.  
-11. Run `brunch watch --server` to run the frontend. It is available on `localhost:3333`
-12. cd into the root folder and use `foreman start -f Procfile-dev` to run the backend.
+11. cd into `frontend/` and run `npm install` and `bower install`.  
+12. Run `brunch watch --server` to run the frontend. It is available on `localhost:3333`
+13. cd into the root folder and use `foreman start -f Procfile-dev` to run the backend.
   * If you don't have foreman installed, install it (alternatively run `bundle exec rails s -p 5000`).
-
 # Getting development environment running
 1. Run the database postgres `postgres -D /usr/local/var/postgres`
+  * `rake db setup` will setup the database if you don't already have it.
 2. Run the rails server via Foreman `foreman start -f Procfile-dev`
 3. `cd` into the `frontend/`, run `brunch watch --server`.
 4. Go to `localhost:3333`.
